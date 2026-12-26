@@ -1,8 +1,22 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.visira.wealthnest",
-        "sha256_cert_fingerprints": ["B0:4C:6B:2D:23:C2:79:04:96:7C:20:A1:4D:27:2A:78:36:70:BF:8D:F2:F0:8F:0D:D8:72:D1:37:EB:FB:82:11"]
-      }
-    }]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.visira.wealthnest",
+      "sha256_cert_fingerprints": [
+        "B0:4C:6B:2D:23:C2:79:04:96:7C:20:A1:4D:27:2A:78:36:70:BF:8D:F2:F0:8F:0D:D8:72:D1:37:EB:FB:82:11"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.visira.moneynest",
+      "sha256_cert_fingerprints": [
+        "5E:95:38:54:D6:A3:76:D5:8B:E4:03:33:F1:3E:49:AC:3E:7D:BC:86:53:C9:8E:BE:25:FC:C4:B4:A1:71:20:A1"
+      ]
+    }
+  }
+]
